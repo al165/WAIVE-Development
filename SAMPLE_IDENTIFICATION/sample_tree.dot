@@ -1,0 +1,10 @@
+graph samples {
+	node [shape=box];
+	a [label="sample", shape=box];
+	b [label="percussive"];
+	c [label="tonal"];
+	d [label="ambient"];
+	a -> b;
+	a -> c;
+	a -> d;
+}
