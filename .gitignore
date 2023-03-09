@@ -8,6 +8,8 @@ __IGNORE/*
 *.mkv
 *.mp4
 *.pkl
+!templates_*.pkl
+
 
 SERVER/*
 REALTIME/*
