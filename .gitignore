@@ -8,7 +8,7 @@ __IGNORE/*
 *.mkv
 *.mp4
 *.pkl
-!templates_*.pkl
+!drum_templates_*.pkl
 
 
 SERVER/*
