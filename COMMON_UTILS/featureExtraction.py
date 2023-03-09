@@ -32,7 +32,7 @@ def features(y, sr=44100, n_fft=2048):
     duration = np.expand_dims(np.log(len(mass)), 0)
     
     frequency_spectrogram_data = librosa.amplitude_to_db(
-        librosa.magphase(librosa.stft(y=y, n_ffts=15 + 1))[0], ref=np.max
+        librosa.magphase(librosa.stft(y=y, n_fft=15 + 1))[0], ref=np.max
     )
     avg_bands = np.array([float(x) for x in np.mean(
         frequency_spectrogram_data, axis=1)])
